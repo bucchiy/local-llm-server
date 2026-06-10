@@ -1,0 +1,24 @@
+# === 秘密情報（絶対にコミットしない）===
+.env
+
+# === プロンプト（個人カスタムの *.txt は除外、雛形 *.example.txt のみ追跡）===
+prompts/*.txt
+!prompts/*.example.txt
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+
+# === ログ ===
+*.log
+api.log
+
+# === 生成物・テスト画像（バイナリ／外部取得物）===
+test_*.png
+real_*.jpg
+*.b64
+roast_out.json
+
+# === OS ===
+.DS_Store
